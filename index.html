@@ -1,0 +1,2090 @@
+<!doctype html>
+<html lang="pl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kwiaciarnia Lawendowa Słupsk | Bukiety, kompozycje kwiatowe | 536 341 651</title>
+    <meta name="description" content="Kwiaciarnia Lawendowa w Słupsku. Piękne bukiety, kompozycje na każdą okazję. Królowej Jadwigi 1/231. Otwarte pn-pt 8-19, sob 8-16. Tel: 536 341 651">
+    <link rel="icon" href="https://i.ibb.co/My68CnLp/616173045-1529108265264158-911031631424482847-n.jpg" type="image/jpeg">
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Nunito:wght@300;400;500;600;700&family=Pinyon+Script&display=swap');
+
+      :root {
+        --white:        #FFFFFF;
+        --off-white:    #FDFCFB;        /* ciepła biel tła */
+        --warm-bg:      #FAF8F5;        /* tło sekcji alternatywnych */
+        --purple:       #42226B;        /* główny kolor marki — głęboki fiolet lawendy */
+        --purple-mid:   #5C3690;        /* jaśniejszy fiolet — hover */
+        --purple-light: #7B52AE;        /* akcent dodatkowy */
+        --purple-pale:  rgba(66,34,107,0.08);   /* bardzo subtelne fioletowe tło */
+        --purple-pale2: rgba(66,34,107,0.14);
+        --purple-line:  rgba(66,34,107,0.2);    /* linie dekoracyjne */
+        --text:         #1A1218;        /* prawie czarny z fioletowym odcieniem */
+        --text-mid:     #5A4A6A;        /* fioletowo-szary tekst pomocniczy */
+        --text-light:   #9A8AAA;        /* trzeciorzędny */
+        --border:       rgba(66,34,107,0.15);
+        --border-light: rgba(66,34,107,0.08);
+        --lavender-bg:  #F4F0F8;        /* jasna lawendowa biel */
+        --transition-duration: 0.4s;
+      }
+
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+
+      html {
+        scroll-behavior: smooth;
+        scroll-padding-top: 74px;
+      }
+
+      body {
+        font-family: 'Nunito', sans-serif;
+        background-color: var(--off-white);
+        color: var(--text);
+        overflow-x: hidden;
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+        line-height: 1.6;
+      }
+
+      /* Reveal animation on scroll */
+      .reveal {
+        opacity: 0;
+        transform: translateY(35px);
+        transition: opacity 1s cubic-bezier(0.215, 0.610, 0.355, 1), transform 1s cubic-bezier(0.215, 0.610, 0.355, 1);
+      }
+
+      .reveal.visible {
+        opacity: 1;
+        transform: translateY(0);
+      }
+
+      /* Typografia */
+      h1, h2, h3, h4, .font-serif {
+        font-family: 'Libre Baskerville', serif;
+      }
+
+      .font-script {
+        font-family: 'Pinyon Script', cursive;
+      }
+
+      /* Nawigacja */
+      nav {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 74px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 0 52px;
+        z-index: 1000;
+        background: rgba(255,255,255,0.08);
+        backdrop-filter: blur(8px);
+        -webkit-backdrop-filter: blur(8px);
+        transition: all 0.4s ease;
+        border-bottom: 1px solid rgba(255,255,255,0.1);
+      }
+
+      nav.scrolled {
+        background: rgba(255, 255, 255, 0.97);
+        backdrop-filter: blur(20px);
+        -webkit-backdrop-filter: blur(20px);
+        border-bottom: 1px solid var(--border);
+        box-shadow: 0 2px 20px rgba(66, 34, 107, 0.08);
+      }
+
+      nav .logo-img {
+        height: 42px;
+        width: 42px;
+        object-fit: cover;
+        border-radius: 50%;
+        border: 2px solid rgba(255,255,255,0.4);
+        transition: border-color 0.4s;
+      }
+
+      nav.scrolled .logo-img {
+        border-color: var(--purple-line);
+      }
+
+      nav .logo-title {
+        font-family: 'Libre Baskerville', serif;
+        font-size: 17px;
+        font-weight: 700;
+        color: var(--white);
+        letter-spacing: 0.5px;
+        display: block;
+        transition: color 0.4s;
+      }
+
+      nav.scrolled .logo-title {
+        color: var(--purple);
+      }
+
+      nav .logo-sub {
+        font-family: 'Nunito', sans-serif;
+        font-size: 11px;
+        font-weight: 300;
+        color: rgba(255,255,255,0.7);
+        letter-spacing: 3px;
+        text-transform: uppercase;
+        display: block;
+        margin-top: 1px;
+        transition: color 0.4s;
+      }
+
+      nav.scrolled .logo-sub {
+        color: var(--text-light);
+      }
+
+      nav .nav-links {
+        display: flex;
+        gap: 36px;
+        align-items: center;
+      }
+
+      nav .nav-links a {
+        font-family: 'Nunito', sans-serif;
+        font-weight: 500;
+        font-size: 13px;
+        color: rgba(255, 255, 255, 0.85);
+        letter-spacing: 1.5px;
+        text-transform: uppercase;
+        text-decoration: none;
+        transition: color 0.3s;
+        position: relative;
+        padding: 6px 0;
+      }
+
+      nav.scrolled .nav-links a {
+        color: var(--text-mid);
+      }
+
+      nav .nav-links a::after {
+        content: '';
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        width: 0;
+        height: 1px;
+        background-color: var(--white);
+        transition: width 0.3s ease;
+      }
+
+      nav.scrolled .nav-links a::after {
+        background-color: var(--purple);
+      }
+
+      nav .nav-links a:hover {
+        color: var(--white);
+      }
+
+      nav.scrolled .nav-links a:hover {
+        color: var(--purple);
+      }
+
+      nav .nav-links a:hover::after {
+        width: 100%;
+      }
+
+      nav .nav-btn {
+        background: rgba(255, 255, 255, 0.2);
+        color: var(--white);
+        padding: 10px 26px;
+        border-radius: 50px;
+        border: 1px solid rgba(255, 255, 255, 0.4);
+        font-family: 'Nunito', sans-serif;
+        font-weight: 600;
+        font-size: 14px;
+        text-decoration: none;
+        display: inline-block;
+        transition: all 0.3s ease;
+      }
+
+      nav .nav-btn:hover {
+        background: rgba(255, 255, 255, 0.35);
+        transform: translateY(-1px);
+        box-shadow: 0 4px 16px rgba(255, 255, 255, 0.15);
+      }
+
+      nav.scrolled .nav-btn {
+        background: var(--purple);
+        color: var(--white);
+        border-color: transparent;
+      }
+
+      nav.scrolled .nav-btn:hover {
+        background: var(--purple-mid);
+        box-shadow: 0 4px 16px rgba(66, 34, 107, 0.3);
+      }
+
+      /* Hamburger Menu */
+      .hamburger {
+        display: none;
+        flex-direction: column;
+        justify-content: space-between;
+        width: 22px;
+        height: 15px;
+        background: transparent;
+        border: none;
+        cursor: pointer;
+        z-index: 1001;
+      }
+
+      .hamburger span {
+        width: 100%;
+        height: 2px;
+        background-color: var(--white);
+        transition: all 0.3s ease;
+      }
+
+      nav.scrolled .hamburger span {
+        background-color: var(--purple);
+      }
+
+      /* Mobile Overlay Menu */
+      .mobile-menu {
+        position: fixed;
+        top: 0;
+        right: -100%;
+        width: 100%;
+        height: 100vh;
+        background-color: rgba(255, 255, 255, 0.98);
+        z-index: 999;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 32px;
+        transition: right 0.4s ease-in-out;
+      }
+
+      .mobile-menu.open {
+        right: 0;
+      }
+
+      .mobile-menu a {
+        font-family: 'Libre Baskerville', serif;
+        font-size: 22px;
+        color: var(--purple);
+        text-decoration: none;
+        letter-spacing: 1px;
+        transition: color 0.3s;
+      }
+
+      .mobile-menu a:hover {
+        color: var(--purple-light);
+      }
+
+      .mobile-menu .nav-btn {
+        background: var(--purple);
+        color: var(--white);
+        border: none;
+        font-family: 'Nunito', sans-serif;
+        font-size: 16px;
+        padding: 12px 32px;
+        border-radius: 50px;
+        margin-top: 10px;
+      }
+
+      /* Hero Section */
+      #hero {
+        min-height: 100vh;
+        position: relative;
+        overflow: hidden;
+        background: linear-gradient(135deg, #2A1245 0%, #42226B 45%, #6B3A9A 100%);
+      }
+
+      #hero .glow-circle {
+        position: absolute;
+        border-radius: 50%;
+        pointer-events: none;
+        filter: blur(80px);
+        opacity: 0.15;
+      }
+
+      #hero .glow-1 {
+        top: 20%;
+        left: 10%;
+        width: 300px;
+        height: 300px;
+        background: radial-gradient(circle, rgba(255,255,255,0.4) 0%, transparent 70%);
+      }
+
+      #hero .glow-2 {
+        bottom: 10%;
+        right: 20%;
+        width: 400px;
+        height: 400px;
+        background: radial-gradient(circle, rgba(123, 82, 174, 0.6) 0%, transparent 70%);
+      }
+
+      #hero .glow-3 {
+        top: 40%;
+        right: 5%;
+        width: 250px;
+        height: 250px;
+        background: radial-gradient(circle, rgba(255, 255, 255, 0.3) 0%, transparent 70%);
+      }
+
+      #hero .hero-content {
+        position: relative;
+        z-index: 2;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        min-height: 100vh;
+        padding: 140px 52px 100px;
+        text-align: center;
+        max-width: 900px;
+        margin: 0 auto;
+      }
+
+      #hero .hero-subtitle {
+        font-family: 'Nunito', sans-serif;
+        font-weight: 300;
+        font-size: 19px;
+        color: rgba(255, 255, 255, 0.85);
+        line-height: 1.85;
+        max-width: 580px;
+        margin-bottom: 32px;
+      }
+
+      /* Marquee Pasek Okazji */
+      .marquee-wrapper {
+        background: var(--lavender-bg);
+        height: 48px;
+        overflow: hidden;
+        position: relative;
+        display: flex;
+        align-items: center;
+        border-bottom: 1px solid rgba(66, 34, 107, 0.1);
+      }
+
+      .marquee {
+        display: flex;
+        width: max-content;
+        animation: marquee 28s linear infinite;
+        white-space: nowrap;
+      }
+
+      .marquee-content {
+        font-family: 'Nunito', sans-serif;
+        font-weight: 500;
+        font-size: 14px;
+        color: var(--purple);
+        letter-spacing: 2px;
+        display: flex;
+        align-items: center;
+        gap: 20px;
+      }
+
+      .marquee-content span.bullet {
+        color: var(--purple-light);
+        font-size: 16px;
+      }
+
+      @keyframes marquee {
+        0% { transform: translateX(0); }
+        100% { transform: translateX(-50%); }
+      }
+
+      @keyframes fade-line {
+        0%, 100% { opacity: 0.8; }
+        50% { opacity: 0.15; }
+      }
+
+      /* Sekcje Ogólne */
+      section {
+        padding: 120px 52px;
+        position: relative;
+      }
+
+      .section-label {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        margin-bottom: 20px;
+      }
+
+      .section-label-text {
+        font-family: 'Pinyon Script', cursive;
+        font-size: 24px;
+        color: var(--purple);
+      }
+
+      .section-label-line {
+        flex: 1;
+        height: 1px;
+        background: var(--border);
+        max-width: 60px;
+      }
+
+      .section-title {
+        font-size: 42px;
+        font-weight: 700;
+        color: var(--text);
+        line-height: 1.2;
+        letter-spacing: 0.5px;
+      }
+
+      .title-separator {
+        width: 48px;
+        height: 2px;
+        background: var(--purple);
+        margin: 22px 0;
+      }
+
+      /* Sekcja O Nas */
+      #o-nas {
+        background-color: var(--off-white);
+      }
+
+      .about-container {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 80px;
+        align-items: center;
+        max-width: 1160px;
+        margin: auto;
+      }
+
+      .about-text p {
+        font-family: 'Nunito', sans-serif;
+        font-weight: 300;
+        font-size: 17px;
+        color: var(--text-mid);
+        line-height: 1.9;
+        margin-bottom: 24px;
+      }
+
+      .about-badges {
+        display: flex;
+        gap: 32px;
+        margin-top: 36px;
+        padding-top: 36px;
+        border-top: 1px solid var(--border-light);
+      }
+
+      .about-badge-item {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+      }
+
+      .about-badge-icon {
+        font-size: 28px;
+        margin-bottom: 6px;
+      }
+
+      .about-badge-label {
+        font-family: 'Nunito', sans-serif;
+        font-weight: 600;
+        font-size: 12px;
+        color: var(--text-light);
+        letter-spacing: 1.5px;
+        text-transform: uppercase;
+      }
+
+      .about-images-wrapper {
+        position: relative;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 12px;
+      }
+
+      .about-images-wrapper img {
+        width: 100%;
+        height: 380px;
+        object-fit: cover;
+        display: block;
+        border-radius: 2px;
+        box-shadow: 0 8px 32px rgba(66, 34, 107, 0.04);
+      }
+
+      .about-images-wrapper img.offset-img {
+        margin-top: 32px;
+      }
+
+      .about-accent-box {
+        position: absolute;
+        bottom: -20px;
+        left: -20px;
+        width: 100px;
+        height: 100px;
+        background: var(--purple);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-direction: column;
+        box-shadow: 0 8px 24px rgba(66, 34, 107, 0.2);
+        z-index: 3;
+      }
+
+      .about-accent-box span.accent-script {
+        font-family: 'Pinyon Script', cursive;
+        font-size: 18px;
+        color: var(--white);
+        display: block;
+      }
+
+      .about-accent-box span.accent-sub {
+        font-family: 'Nunito', sans-serif;
+        font-size: 11px;
+        color: rgba(255, 255, 255, 0.75);
+        letter-spacing: 2px;
+        text-transform: uppercase;
+        display: block;
+        margin-top: 2px;
+      }
+
+      /* Sekcja Galeria */
+      #galeria {
+        background-color: var(--warm-bg);
+      }
+
+      .gallery-header {
+        text-align: center;
+        max-width: 600px;
+        margin: 0 auto 60px;
+      }
+
+      .gallery-header h2 {
+        font-size: 48px;
+        font-weight: 700;
+        color: var(--text);
+        letter-spacing: 0.5px;
+        line-height: 1.1;
+      }
+
+      .gallery-header .ornament {
+        display: flex;
+        align-items: center;
+        gap: 16px;
+        justify-content: center;
+        margin: 20px 0;
+      }
+
+      .gallery-header .ornament-line {
+        width: 48px;
+        height: 1px;
+        background: linear-gradient(to right, transparent, var(--purple-line));
+      }
+
+      .gallery-header .ornament-line.right {
+        background: linear-gradient(to left, transparent, var(--purple-line));
+      }
+
+      .gallery-header .ornament-icon {
+        color: var(--purple);
+        font-size: 16px;
+      }
+
+      .gallery-header p {
+        font-family: 'Nunito', sans-serif;
+        font-weight: 300;
+        font-size: 16px;
+        color: var(--text-mid);
+        line-height: 1.8;
+      }
+
+      /* Masonry Gallery Grid */
+      .gallery-masonry {
+        columns: 4;
+        column-gap: 12px;
+        max-width: 1200px;
+        margin: 0 auto;
+      }
+
+      .gallery-masonry .gal-item {
+        break-inside: avoid;
+        margin-bottom: 12px;
+        overflow: hidden;
+        position: relative;
+        cursor: pointer;
+        border-radius: 2px;
+        box-shadow: 0 4px 16px rgba(0, 0, 0, 0.02);
+      }
+
+      .gallery-masonry .gal-item img {
+        width: 100%;
+        height: auto;
+        display: block;
+        transition: transform 0.5s ease;
+      }
+
+      .gallery-masonry .gal-item:hover img {
+        transform: scale(1.05);
+      }
+
+      .gallery-masonry .gal-item::after {
+        content: '';
+        position: absolute;
+        inset: 0;
+        background: linear-gradient(to bottom, transparent 40%, rgba(66, 34, 107, 0.45) 100%);
+        opacity: 0;
+        transition: opacity 0.4s ease;
+      }
+
+      .gallery-masonry .gal-item:hover::after {
+        opacity: 1;
+      }
+
+      /* Modal dla podglądu zdjęć (Lightbox) */
+      .lightbox {
+        position: fixed;
+        inset: 0;
+        background: rgba(26, 18, 24, 0.96);
+        z-index: 2000;
+        display: none;
+        align-items: center;
+        justify-content: center;
+        padding: 24px;
+        opacity: 0;
+        transition: opacity 0.3s ease;
+      }
+
+      .lightbox.open {
+        display: flex;
+        opacity: 1;
+      }
+
+      .lightbox-content {
+        max-width: 90%;
+        max-height: 85vh;
+        position: relative;
+      }
+
+      .lightbox-img {
+        max-width: 100%;
+        max-height: 85vh;
+        object-fit: contain;
+        border: 2px solid rgba(255, 255, 255, 0.1);
+        border-radius: 2px;
+        box-shadow: 0 10px 40px rgba(0,0,0,0.5);
+      }
+
+      .lightbox-close {
+        position: absolute;
+        top: -40px;
+        right: 0;
+        background: transparent;
+        border: none;
+        color: var(--white);
+        font-size: 32px;
+        cursor: pointer;
+        transition: color 0.3s;
+      }
+
+      .lightbox-close:hover {
+        color: var(--lavender-bg);
+      }
+
+      .lightbox-nav {
+        position: absolute;
+        top: 50%;
+        transform: translateY(-50%);
+        background: rgba(255, 255, 255, 0.1);
+        border: none;
+        color: var(--white);
+        width: 44px;
+        height: 44px;
+        border-radius: 50%;
+        font-size: 18px;
+        cursor: pointer;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        transition: all 0.3s;
+      }
+
+      .lightbox-nav:hover {
+        background: rgba(255, 255, 255, 0.25);
+        color: var(--lavender-bg);
+      }
+
+      .lightbox-nav.prev {
+        left: -60px;
+      }
+
+      .lightbox-nav.next {
+        right: -60px;
+      }
+
+      /* Sekcja Godziny Otwarcia */
+      #godziny {
+        background-color: var(--purple);
+        color: var(--white);
+      }
+
+      .hours-container {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 80px;
+        align-items: center;
+        max-width: 1100px;
+        margin: auto;
+      }
+
+      .hours-info h2 {
+        font-weight: 700;
+        font-size: 48px;
+        color: #ffffff;
+        letter-spacing: 1px;
+        line-height: 1.1;
+      }
+
+      .hours-info .divider {
+        width: 48px;
+        height: 2px;
+        background: rgba(255, 255, 255, 0.4);
+        margin: 24px 0;
+      }
+
+      .hours-info p {
+        font-family: 'Nunito', sans-serif;
+        font-weight: 300;
+        font-size: 17px;
+        color: rgba(255, 255, 255, 0.7);
+        line-height: 1.85;
+        max-width: 380px;
+      }
+
+      .hours-btn {
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+        background: rgba(255, 255, 255, 0.12);
+        border: 1px solid rgba(255, 255, 255, 0.3);
+        color: #fff;
+        text-decoration: none;
+        padding: 14px 28px;
+        border-radius: 50px;
+        font-family: 'Nunito', sans-serif;
+        font-size: 14px;
+        letter-spacing: 1.5px;
+        margin-top: 36px;
+        transition: all 0.3s;
+      }
+
+      .hours-btn:hover {
+        background: rgba(255, 255, 255, 0.2);
+        border-color: rgba(255, 255, 255, 0.5);
+      }
+
+      .hours-table {
+        background: rgba(255, 255, 255, 0.05);
+        border: 1px solid rgba(255, 255, 255, 0.12);
+        padding: 36px 40px;
+        border-radius: 2px;
+      }
+
+      .hours-row {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 14px 0;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+      }
+
+      .hours-row span.day {
+        font-family: 'Nunito', sans-serif;
+        font-weight: 400;
+        font-size: 15px;
+        color: rgba(255, 255, 255, 0.7);
+        letter-spacing: 0.5px;
+      }
+
+      .hours-row span.time {
+        font-family: 'Libre Baskerville', serif;
+        font-size: 15px;
+        color: #ffffff;
+      }
+
+      .hours-row.featured {
+        background: rgba(255, 255, 255, 0.05);
+        padding: 14px 12px;
+        margin: 0 -12px;
+        border-radius: 2px;
+      }
+
+      .hours-row.featured span.day-title {
+        font-family: 'Nunito', sans-serif;
+        font-weight: 600;
+        font-size: 15px;
+        color: #fff;
+      }
+
+      .hours-row.featured span.day-sub {
+        font-family: 'Nunito', sans-serif;
+        font-size: 11px;
+        color: rgba(255, 255, 255, 0.5);
+        display: block;
+        margin-top: 2px;
+        letter-spacing: 1px;
+      }
+
+      .hours-row.featured span.time {
+        font-weight: 700;
+        color: #ffffff;
+      }
+
+      .hours-row.closed span.day {
+        color: rgba(255, 255, 255, 0.4);
+      }
+
+      .hours-row.closed span.time {
+        font-family: 'Nunito', sans-serif;
+        font-size: 13px;
+        color: rgba(255, 255, 255, 0.3);
+        letter-spacing: 2px;
+        text-transform: uppercase;
+      }
+
+      /* Sekcja Opinie */
+      #opinie {
+        background-color: var(--off-white);
+      }
+
+      .opinions-header {
+        text-align: center;
+        max-width: 600px;
+        margin: 0 auto 60px;
+      }
+
+      .opinions-header h2 {
+        font-size: 46px;
+        font-weight: 700;
+        color: var(--text);
+      }
+
+      .opinions-header .ornament {
+        display: flex;
+        align-items: center;
+        gap: 16px;
+        justify-content: center;
+        margin: 20px 0;
+      }
+
+      .opinions-header .ornament-line {
+        width: 40px;
+        height: 1px;
+        background: var(--border);
+      }
+
+      .opinions-header .ornament-icon {
+        color: var(--purple);
+        font-size: 16px;
+      }
+
+      .opinions-header a {
+        font-family: 'Nunito', sans-serif;
+        font-size: 14px;
+        color: var(--purple);
+        text-decoration: none;
+        letter-spacing: 1px;
+        font-weight: 600;
+        transition: color 0.3s;
+      }
+
+      .opinions-header a:hover {
+        color: var(--purple-mid);
+      }
+
+      .opinions-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 24px;
+        max-width: 1100px;
+        margin: auto;
+      }
+
+      .opinion-card {
+        background: var(--white);
+        border: 1px solid var(--border-light);
+        padding: 40px 36px;
+        position: relative;
+        box-shadow: 0 4px 24px rgba(66, 34, 107, 0.03);
+        border-radius: 2px;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        transition: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+      }
+
+      .opinion-card:hover {
+        box-shadow: 0 12px 40px rgba(66, 34, 107, 0.08);
+        transform: translateY(-4px);
+        border-color: rgba(66, 34, 107, 0.12);
+      }
+
+      .opinion-card .card-decor {
+        width: 36px;
+        height: 2px;
+        background: var(--purple);
+        margin-bottom: 24px;
+      }
+
+      .opinion-card .stars {
+        font-size: 15px;
+        color: var(--purple);
+        letter-spacing: 3px;
+        display: block;
+        margin-bottom: 20px;
+      }
+
+      .opinion-card .quote-icon {
+        position: absolute;
+        top: 24px;
+        right: 28px;
+        font-family: 'Libre Baskerville', serif;
+        font-size: 60px;
+        color: rgba(66, 34, 107, 0.05);
+        line-height: 1;
+        user-select: none;
+      }
+
+      .opinion-card .quote-text {
+        font-family: 'Libre Baskerville', serif;
+        font-style: italic;
+        font-weight: 400;
+        font-size: 15px;
+        color: var(--text-mid);
+        line-height: 1.85;
+        margin-bottom: 24px;
+      }
+
+      .opinion-card .author-section {
+        margin-top: auto;
+        padding-top: 20px;
+        border-top: 1px solid var(--border-light);
+        display: flex;
+        align-items: center;
+        gap: 12px;
+      }
+
+      .opinion-card .avatar {
+        width: 36px;
+        height: 36px;
+        border-radius: 50%;
+        background: var(--purple-pale);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 16px;
+      }
+
+      .opinion-card .author-name {
+        font-family: 'Nunito', sans-serif;
+        font-weight: 600;
+        font-size: 14px;
+        color: var(--text);
+        display: block;
+      }
+
+      .opinion-card .author-sub {
+        font-family: 'Nunito', sans-serif;
+        font-size: 12px;
+        color: var(--text-light);
+        letter-spacing: 1px;
+        display: block;
+      }
+
+      /* Delays for cascading reveal animations */
+      .opinion-card:nth-child(2) { transition-delay: 0.15s; }
+      .opinion-card:nth-child(3) { transition-delay: 0.3s; }
+
+      /* Sekcja Kontakt */
+      #kontakt {
+        background-color: var(--warm-bg);
+      }
+
+      .contact-container {
+        display: grid;
+        grid-template-columns: 1fr 1.3fr;
+        gap: 72px;
+        align-items: start;
+        max-width: 1100px;
+        margin: 60px auto 0;
+      }
+
+      .contact-info-list {
+        display: flex;
+        flex-direction: column;
+      }
+
+      .contact-info-item {
+        display: flex;
+        gap: 18px;
+        align-items: flex-start;
+        padding: 22px 0;
+        border-bottom: 1px solid var(--border-light);
+      }
+
+      .contact-info-item:first-child {
+        padding-top: 0;
+      }
+
+      .contact-icon-wrapper {
+        width: 44px;
+        height: 44px;
+        background: var(--purple-pale);
+        border: 1px solid var(--border);
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-shrink: 0;
+        font-size: 18px;
+        color: var(--purple);
+      }
+
+      .contact-item-label {
+        font-family: 'Nunito', sans-serif;
+        font-weight: 500;
+        font-size: 11px;
+        color: var(--text-light);
+        letter-spacing: 3px;
+        text-transform: uppercase;
+        display: block;
+        margin-bottom: 5px;
+      }
+
+      .contact-item-val {
+        font-family: 'Libre Baskerville', serif;
+        font-size: 17px;
+        color: var(--text);
+        line-height: 1.4;
+      }
+
+      .contact-item-val a {
+        color: inherit;
+        text-decoration: none;
+        transition: color 0.3s;
+      }
+
+      .contact-item-val a:hover {
+        color: var(--purple);
+      }
+
+      .contact-btn {
+        display: inline-block;
+        margin-top: 36px;
+        background: var(--purple);
+        color: var(--white);
+        padding: 15px 40px;
+        border-radius: 50px;
+        font-family: 'Nunito', sans-serif;
+        font-size: 14px;
+        font-weight: 600;
+        letter-spacing: 1.5px;
+        text-decoration: none;
+        transition: all 0.3s ease;
+        border: none;
+        cursor: pointer;
+        box-shadow: 0 4px 12px rgba(66, 34, 107, 0.1);
+      }
+
+      .contact-btn:hover {
+        background: var(--purple-mid);
+        transform: translateY(-2px);
+        box-shadow: 0 8px 28px rgba(66, 34, 107, 0.3);
+      }
+
+      .map-wrapper {
+        display: flex;
+        flex-direction: column;
+      }
+
+      .map-iframe-container {
+        position: relative;
+        padding-bottom: 65%;
+        height: 0;
+        overflow: hidden;
+        border: 1px solid var(--border);
+        border-radius: 2px;
+      }
+
+      .map-iframe-container iframe {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        border: 0;
+      }
+
+      .map-footer {
+        background: var(--purple-pale);
+        border: 1px solid var(--border);
+        border-top: 2px solid var(--purple);
+        padding: 14px 20px;
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        border-bottom-left-radius: 2px;
+        border-bottom-right-radius: 2px;
+      }
+
+      .map-footer span.icon {
+        font-size: 15px;
+      }
+
+      .map-footer span.address-text {
+        font-family: 'Nunito', sans-serif;
+        font-size: 14px;
+        color: var(--text-mid);
+      }
+
+      /* Stopka */
+      footer {
+        background-color: var(--purple);
+        color: var(--white);
+        padding: 80px 52px 40px;
+      }
+
+      .footer-top {
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-start;
+        gap: 40px;
+        flex-wrap: wrap;
+        max-width: 1160px;
+        margin: 0 auto 40px;
+      }
+
+      .footer-logo-section {
+        flex: 1;
+        min-width: 250px;
+      }
+
+      .footer-logo-section .logo-wrapper {
+        text-decoration: none;
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        margin-bottom: 16px;
+      }
+
+      .footer-logo-section .logo-img {
+        height: 42px;
+        width: 42px;
+        object-fit: cover;
+        border-radius: 50%;
+        border: 2px solid rgba(255, 255, 255, 0.5);
+      }
+
+      .footer-logo-section .logo-title {
+        font-size: 18px;
+        font-weight: 700;
+        color: var(--white);
+        letter-spacing: 0.5px;
+      }
+
+      .footer-logo-section .logo-fullname {
+        font-family: 'Nunito', sans-serif;
+        font-size: 12px;
+        font-weight: 300;
+        color: rgba(255, 255, 255, 0.5);
+        display: block;
+        margin-top: 4px;
+      }
+
+      .footer-logo-section .logo-desc {
+        font-family: 'Nunito', sans-serif;
+        font-weight: 300;
+        font-size: 14px;
+        color: rgba(255, 255, 255, 0.55);
+        max-width: 260px;
+        line-height: 1.8;
+        margin-top: 14px;
+      }
+
+      .footer-col {
+        flex: 1;
+        min-width: 200px;
+      }
+
+      .footer-col .col-title {
+        font-family: 'Nunito', sans-serif;
+        font-weight: 600;
+        font-size: 11px;
+        color: rgba(255, 255, 255, 0.5);
+        letter-spacing: 3px;
+        text-transform: uppercase;
+        margin-bottom: 18px;
+        display: block;
+      }
+
+      .footer-col ul {
+        list-style: none;
+      }
+
+      .footer-col ul li {
+        font-family: 'Nunito', sans-serif;
+        font-weight: 300;
+        font-size: 14px;
+        color: rgba(255, 255, 255, 0.65);
+        line-height: 2.2;
+      }
+
+      .footer-col .phone-link {
+        font-family: 'Libre Baskerville', serif;
+        font-size: 18px;
+        color: var(--white);
+        text-decoration: none;
+        display: inline-block;
+        margin-bottom: 10px;
+        transition: color 0.3s;
+      }
+
+      .footer-col .phone-link:hover {
+        color: var(--lavender-bg);
+      }
+
+      .footer-col .fb-link {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        color: rgba(255, 255, 255, 0.65);
+        font-family: 'Nunito', sans-serif;
+        font-size: 14px;
+        text-decoration: none;
+        margin-top: 14px;
+        transition: color 0.3s;
+      }
+
+      .footer-col .fb-link:hover {
+        color: var(--white);
+      }
+
+      .footer-bottom {
+        border-top: 1px solid rgba(255, 255, 255, 0.1);
+        padding-top: 28px;
+        max-width: 1160px;
+        margin: 0 auto;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 12px;
+      }
+
+      .footer-bottom .copyright {
+        font-family: 'Nunito', sans-serif;
+        font-weight: 300;
+        font-size: 12px;
+        color: rgba(255, 255, 255, 0.35);
+      }
+
+      .footer-bottom .motto {
+        font-family: 'Pinyon Script', cursive;
+        font-size: 20px;
+        color: rgba(255, 255, 255, 0.4);
+      }
+
+      .footer-bottom .motto-icon {
+        font-size: 16px;
+        opacity: 0.5;
+      }
+
+      /* RWD Medias */
+      @media (max-width: 1024px) {
+        nav {
+          padding: 0 32px;
+        }
+        section {
+          padding: 100px 32px;
+        }
+        .gallery-masonry {
+          columns: 3;
+        }
+        .about-container {
+          gap: 40px;
+        }
+        .opinions-grid {
+          grid-template-columns: repeat(3, 1fr);
+          gap: 16px;
+        }
+        .opinion-card {
+          padding: 30px 24px;
+        }
+      }
+
+      @media (max-width: 768px) {
+        nav {
+          padding: 0 24px;
+        }
+        nav .nav-links, nav .nav-btn {
+          display: none;
+        }
+        .hamburger {
+          display: flex;
+        }
+        section {
+          padding: 80px 24px;
+        }
+        .about-container {
+          grid-template-columns: 1fr;
+          gap: 60px;
+        }
+        .about-images-wrapper {
+          margin-top: 20px;
+        }
+        .gallery-masonry {
+          columns: 2;
+        }
+        .gallery-header h2 {
+          font-size: 36px;
+        }
+        .hours-container {
+          grid-template-columns: 1fr;
+          gap: 50px;
+        }
+        .opinions-grid {
+          grid-template-columns: 1fr;
+          gap: 24px;
+        }
+        .opinion-card {
+          padding: 40px 36px;
+        }
+        .contact-container {
+          grid-template-columns: 1fr;
+          gap: 60px;
+        }
+        .footer-top {
+          flex-direction: column;
+          gap: 32px;
+        }
+        .footer-bottom {
+          flex-direction: column;
+          text-align: center;
+          gap: 16px;
+        }
+      }
+
+      @media (max-width: 480px) {
+        nav {
+          padding: 0 16px;
+          height: 68px;
+        }
+        nav .logo-title {
+          font-size: 15px;
+        }
+        nav .logo-sub {
+          font-size: 10px;
+        }
+        #hero .hero-content {
+          padding: 120px 20px 80px;
+        }
+        #hero .hero-subtitle {
+          font-size: 16px;
+        }
+        .section-title {
+          font-size: 32px;
+        }
+        .gallery-masonry {
+          columns: 1;
+        }
+        .gallery-header h2 {
+          font-size: 32px;
+        }
+        .opinions-header h2 {
+          font-size: 32px;
+        }
+        .hours-info h2 {
+          font-size: 36px;
+        }
+        .hours-table {
+          padding: 24px 20px;
+        }
+        .about-accent-box {
+          bottom: -10px;
+          left: -10px;
+          width: 80px;
+          height: 80px;
+        }
+        .about-accent-box span.accent-script {
+          font-size: 15px;
+        }
+        .about-accent-box span.accent-sub {
+          font-size: 9px;
+        }
+        .lightbox-nav {
+          width: 36px;
+          height: 36px;
+          font-size: 14px;
+        }
+        .lightbox-nav.prev {
+          left: -10px;
+        }
+        .lightbox-nav.next {
+          right: -10px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+
+    <!-- Nawigacja -->
+    <nav class="nav-light">
+      <a href="#" style="text-decoration:none;display:flex;align-items:center;gap:12px;">
+        <img class="logo-img" src="https://i.ibb.co/My68CnLp/616173045-1529108265264158-911031631424482847-n.jpg" alt="Kwiaciarnia Lawendowa">
+        <div>
+          <span class="logo-title">Kwiaciarnia Lawendowa</span>
+          <span class="logo-sub">Słupsk</span>
+        </div>
+      </a>
+
+      <div class="nav-links">
+        <a href="#o-nas">O nas</a>
+        <a href="#galeria">Galeria</a>
+        <a href="#godziny">Godziny</a>
+        <a href="#kontakt">Kontakt</a>
+      </div>
+
+      <div>
+        <a href="tel:536341651" class="nav-btn">536 341 651</a>
+      </div>
+
+      <button class="hamburger" aria-label="Menu mobilne">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </nav>
+
+    <!-- Menu mobilne -->
+    <div class="mobile-menu">
+      <a href="#o-nas">O nas</a>
+      <a href="#galeria">Galeria</a>
+      <a href="#godziny">Godziny</a>
+      <a href="#kontakt">Kontakt</a>
+      <a href="tel:536341651" class="nav-btn">536 341 651</a>
+    </div>
+
+    <!-- Sekcja Hero -->
+    <section id="hero">
+      <div class="glow-circle glow-1"></div>
+      <div class="glow-circle glow-2"></div>
+      <div class="glow-circle glow-3"></div>
+      
+      <!-- Dekoracja botaniczna SVG po prawej stronie -->
+      <div style="position:absolute;right:-60px;top:50%;transform:translateY(-50%);width:580px;height:580px;pointer-events:none;opacity:0.12;">
+        <svg viewBox="0 0 580 580" xmlns="http://www.w3.org/2000/svg">
+          <!-- Wielki okrąg -->
+          <circle cx="290" cy="290" r="280" fill="none" stroke="white" stroke-width="1"/>
+          <circle cx="290" cy="290" r="200" fill="none" stroke="white" stroke-width="0.5"/>
+          <!-- Gałązki lawendy -->
+          <line x1="200" y1="100" x2="200" y2="480" stroke="white" stroke-width="1.5"/>
+          <circle cx="200" cy="100" r="5" fill="white"/><circle cx="200" cy="120" r="4" fill="white"/>
+          <circle cx="200" cy="140" r="4" fill="white"/><circle cx="200" cy="160" r="3" fill="white"/>
+          <line x1="240" y1="150" x2="240" y2="500" stroke="white" stroke-width="1.5"/>
+          <circle cx="240" cy="150" r="5" fill="white"/><circle cx="240" cy="170" r="4" fill="white"/>
+          <circle cx="240" cy="190" r="4" fill="white"/><circle cx="240" cy="210" r="3" fill="white"/>
+          <line x1="360" y1="80" x2="360" y2="460" stroke="white" stroke-width="1.5"/>
+          <circle cx="360" cy="80" r="5" fill="white"/><circle cx="360" cy="100" r="4" fill="white"/>
+          <circle cx="360" cy="120" r="4" fill="white"/><circle cx="360" cy="140" r="3" fill="white"/>
+          <line x1="400" y1="120" x2="400" y2="500" stroke="white" stroke-width="1.5"/>
+          <circle cx="400" cy="120" r="5" fill="white"/><circle cx="400" cy="140" r="4" fill="white"/>
+          <circle cx="400" cy="160" r="4" fill="white"/>
+        </svg>
+      </div>
+
+      <div class="hero-content">
+        <div style="display:flex;align-items:center;gap:20px;margin-bottom:20px;">
+          <div style="width:56px;height:1px;background:rgba(255,255,255,0.4);"></div>
+          <span class="font-script" style="font-size:26px;color:rgba(255,255,255,0.8);">Słupsk</span>
+          <div style="width:56px;height:1px;background:rgba(255,255,255,0.4);"></div>
+        </div>
+
+        <h1 style="font-family:'Libre Baskerville',serif;color:#FFFFFF;line-height:1.05;letter-spacing:1px;">
+          <span style="display:block;font-weight:400;font-style:italic;font-size:clamp(18px,3vw,28px);color:rgba(255,255,255,0.7);letter-spacing:4px;text-transform:uppercase;margin-bottom:8px;">Kwiaciarnia</span>
+          <span style="display:block;font-weight:700;font-size:clamp(36px,8.5vw,110px);line-height:0.9;letter-spacing:3px;text-transform:uppercase;">LAWENDOWA</span>
+        </h1>
+
+        <div style="display:flex;align-items:center;gap:20px;margin:28px auto;">
+          <div style="width:70px;height:1px;background:linear-gradient(to right,transparent,rgba(255,255,255,0.5));"></div>
+          <svg width="24" height="32" viewBox="0 0 24 32" style="opacity:0.7;">
+            <line x1="12" y1="32" x2="12" y2="10" stroke="white" stroke-width="1.5"/>
+            <circle cx="12" cy="10" r="3" fill="white"/>
+            <circle cx="12" cy="18" r="2.5" fill="white"/>
+            <circle cx="12" cy="25" r="2" fill="white"/>
+            <circle cx="7" cy="14" r="2" fill="white"/>
+            <circle cx="17" cy="14" r="2" fill="white"/>
+          </svg>
+          <div style="width:70px;height:1px;background:linear-gradient(to left,transparent,rgba(255,255,255,0.5));"></div>
+        </div>
+
+        <p class="hero-subtitle">
+          Piękne bukiety i kompozycje kwiatowe na każdą okazję — z pasją i dbałością o każdy szczegół.
+        </p>
+
+        <div style="display:inline-flex;align-items:center;gap:10px;background:rgba(255,255,255,0.12);border:1px solid rgba(255,255,255,0.25);padding:10px 24px;border-radius:50px;margin-top:20px;">
+          <span style="color:rgba(255,255,255,0.9);font-size:14px;">🌸</span>
+          <span style="font-family:'Nunito',sans-serif;font-size:13px;color:rgba(255,255,255,0.85);letter-spacing:1.5px;">Pn–Pt: 8–19 · Sob: 8–16</span>
+        </div>
+
+        <div style="display:flex;gap:16px;justify-content:center;flex-wrap:wrap;margin-top:36px;width:100%;">
+          <a href="tel:536341651" style="background: #fff; color: var(--purple); padding: 15px 40px; border-radius: 50px; border: none; font-family:'Nunito',sans-serif; font-weight:600; font-size:14px; letter-spacing:1.5px; text-decoration: none; display: inline-block; transition: all 0.3s;" onmouseover="this.style.background='var(--lavender-bg)'; this.style.transform='translateY(-2px)'; this.style.boxShadow='0 8px 28px rgba(0,0,0,0.2)';" onmouseout="this.style.background='#fff'; this.style.transform='translateY(0)'; this.style.boxShadow='none';">
+            Zadzwoń: 536 341 651
+          </a>
+          <a href="#galeria" style="border: 1px solid rgba(255,255,255,0.45); color: #fff; background: transparent; padding: 15px 36px; border-radius: 50px; font-family:'Nunito',sans-serif; font-weight:500; font-size:14px; letter-spacing:1.5px; text-decoration: none; display: inline-block; transition: all 0.3s;" onmouseover="this.style.background='rgba(255,255,255,0.12)'; this.style.borderColor='rgba(255,255,255,0.7)';" onmouseout="this.style.background='transparent'; this.style.borderColor='rgba(255,255,255,0.45)';">
+            Zobacz galerię
+          </a>
+        </div>
+      </div>
+
+      <div style="position:absolute;bottom:36px;left:50%;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:8px;">
+        <span style="font-family:'Nunito',sans-serif;font-size:10px;color:rgba(255,255,255,0.4);letter-spacing:3px;text-transform:uppercase;">Odkryj</span>
+        <div style="width:1px;height:44px;background:linear-gradient(to bottom,rgba(255,255,255,0.5),transparent);animation:fade-line 2s ease infinite;"></div>
+      </div>
+    </section>
+
+    <!-- Pasek Okazji (Ticker) -->
+    <div class="marquee-wrapper">
+      <div class="marquee">
+        <div class="marquee-content">
+          Bukiety ślubne <span class="bullet">✿</span> Urodziny <span class="bullet">✿</span> Rocznice <span class="bullet">✿</span> Chrzciny <span class="bullet">✿</span> Kondolencje <span class="bullet">✿</span> Komunia <span class="bullet">✿</span> Walentynki <span class="bullet">✿</span> Kompozycje stołowe <span class="bullet">✿</span> Kwiaty na zamówienie <span class="bullet">✿</span> Dekoracje floral <span class="bullet">✿</span>&nbsp;
+        </div>
+        <div class="marquee-content">
+          Bukiety ślubne <span class="bullet">✿</span> Urodziny <span class="bullet">✿</span> Rocznice <span class="bullet">✿</span> Chrzciny <span class="bullet">✿</span> Kondolencje <span class="bullet">✿</span> Komunia <span class="bullet">✿</span> Walentynki <span class="bullet">✿</span> Kompozycje stołowe <span class="bullet">✿</span> Kwiaty na zamówienie <span class="bullet">✿</span> Dekoracje floral <span class="bullet">✿</span>&nbsp;
+        </div>
+      </div>
+    </div>
+
+    <!-- Sekcja O Nas -->
+    <section id="o-nas">
+      <div class="about-container">
+        <div class="about-text reveal">
+          <div class="section-label">
+            <span class="section-label-text">o kwiaciarni</span>
+            <div class="section-label-line"></div>
+          </div>
+          <h2 class="section-title">Piękno kwiatów w sercu Słupska</h2>
+          <div class="title-separator"></div>
+          <p>
+            Kwiaciarnia Lawendowa to miejsce, gdzie każdy bukiet to dzieło sztuki. Od lat tworzymy piękne kompozycje florystyczne dla mieszkańców Słupska i okolic — z pasją, dbałością o szczegóły i sercem.
+          </p>
+          <p>
+            Specjalizujemy się w bukietach na każdą okazję — od urodzin i jubileuszy, przez śluby i chrzciny, aż po kompozycje kondolencyjne. Każde zamówienie traktujemy indywidualnie.
+          </p>
+          
+          <div class="about-badges">
+            <div class="about-badge-item">
+              <span class="about-badge-icon">🌸</span>
+              <span class="about-badge-label">Bukiety</span>
+            </div>
+            <div class="about-badge-item">
+              <span class="about-badge-icon">💐</span>
+              <span class="about-badge-label">Kompozycje</span>
+            </div>
+            <div class="about-badge-item">
+              <span class="about-badge-icon">🌿</span>
+              <span class="about-badge-label">Dekoracje</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-images-wrapper reveal" style="transition-delay: 0.2s;">
+          <img src="https://i.ibb.co/Rpz3R8t9/733674241-1631668874606896-3172058567305285690-n.png" alt="Kwiaciarnia Lawendowa Słupsk">
+          <img src="https://i.ibb.co/7NrJQMMv/729658379-933922109667372-6655343988454322412-n.png" class="offset-img" alt="Kwiaciarnia Lawendowa Słupsk">
+          
+          <div class="about-accent-box">
+            <span class="accent-script">od lat</span>
+            <span class="accent-sub">z pasją</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sekcja Galeria -->
+    <section id="galeria">
+      <div class="gallery-header reveal">
+        <span class="font-script" style="font-size:26px;color:var(--purple);display:block;margin-bottom:10px;">nasze realizacje</span>
+        <h2>Galeria kwiatów</h2>
+        <div class="ornament">
+          <div class="ornament-line"></div>
+          <span class="ornament-icon">✿</span>
+          <div class="ornament-line right"></div>
+        </div>
+        <p>Każdy bukiet to historia — zajrzyj i znajdź inspirację na swój wyjątkowy dzień.</p>
+      </div>
+
+      <div class="gallery-masonry reveal">
+        <!-- 17 Zdjęć w galerii -->
+        <div class="gal-item" data-index="0">
+          <img src="https://i.ibb.co/Rpz3R8t9/733674241-1631668874606896-3172058567305285690-n.png" alt="Bukiet kwiaciarnia Lawendowa Słupsk" fetchpriority="high">
+        </div>
+        <div class="gal-item" data-index="1">
+          <img src="https://i.ibb.co/7NrJQMMv/729658379-933922109667372-6655343988454322412-n.png" alt="Kompozycja kwiatowa kwiaciarnia Lawendowa Słupsk" fetchpriority="high">
+        </div>
+        <div class="gal-item" data-index="2">
+          <img src="https://i.ibb.co/PsVQFbS0/730760591-1322379159495923-3364212563257835507-n.png" alt="Dekoracje florystyczne kwiaciarnia Słupsk" fetchpriority="high">
+        </div>
+        <div class="gal-item" data-index="3">
+          <img src="https://i.ibb.co/3ygTNwQ0/731823609-990556346935799-6391175463010580894-n.png" alt="Bukiet na zamówienie kwiaciarnia Lawendowa" fetchpriority="high">
+        </div>
+        <div class="gal-item" data-index="4">
+          <img src="https://i.ibb.co/wNhqxr3H/730382013-2128290428043015-2560886021522626152-n.png" alt="Piękne kwiaty Słupsk" fetchpriority="high">
+        </div>
+        <div class="gal-item" data-index="5">
+          <img src="https://i.ibb.co/GQVCcwmn/730516028-1335775038529910-2598106453480018544-n.png" alt="Kompozycja ślubna Słupsk" fetchpriority="high">
+        </div>
+        <div class="gal-item" data-index="6">
+          <img src="https://i.ibb.co/353n2mPR/731163857-1285886333758395-2179434652845969562-n.png" alt="Kwiaty na każdą okazję Lawendowa" fetchpriority="high">
+        </div>
+        <div class="gal-item" data-index="7">
+          <img src="https://i.ibb.co/qLPB3wZM/728213366-2306895530045954-6822436448057357842-n.png" alt="Bukiet upominkowy Lawendowa Słupsk" fetchpriority="high">
+        </div>
+        <div class="gal-item" data-index="8">
+          <img src="https://i.ibb.co/mWHy0v0/730653550-2065041257697071-3908443548731879195-n.png" alt="Dekoracje ślubne Słupsk" fetchpriority="high">
+        </div>
+        <div class="gal-item" data-index="9">
+          <img src="https://i.ibb.co/Y7W9cmzN/735576740-823215610725897-7847484667489454725-n.png" alt="Florystyka artystyczna Słupsk" fetchpriority="high">
+        </div>
+        <div class="gal-item" data-index="10">
+          <img src="https://i.ibb.co/NdPJh0Gq/729768946-1082089807814806-4892110928283701587-n.png" alt="Bukiet okolicznościowy Słupsk" fetchpriority="high">
+        </div>
+        <div class="gal-item" data-index="11">
+          <img src="https://i.ibb.co/zTwxGj23/733309693-1353916873346006-7316007906655176728-n.png" alt="Kompozycja lawendowa róże zielone" fetchpriority="high">
+        </div>
+        <div class="gal-item" data-index="12">
+          <img src="https://i.ibb.co/PZgYTpk1/733309576-1008897245184004-4399433445719710764-n.png" alt="Kwiaty w pudełku kwiaciarnia Lawendowa" fetchpriority="high">
+        </div>
+        <div class="gal-item" data-index="13">
+          <img src="https://i.ibb.co/hJ9NzVmW/730530342-1034949632406387-2296279729547577181-n.png" alt="Wiązanki kompozycje Słupsk" fetchpriority="high">
+        </div>
+        <div class="gal-item" data-index="14">
+          <img src="https://i.ibb.co/hRpvmRVJ/731674447-2225018528269110-9208317699724570074-n.png" alt="Dekoracja kwiatowa Słupsk" fetchpriority="high">
+        </div>
+        <div class="gal-item" data-index="15">
+          <img src="https://i.ibb.co/5XC2ZdR5/731339097-2274591456678534-3833180963466309453-n.png" alt="Bukiety mieszane kwiaciarnia" fetchpriority="high">
+        </div>
+        <div class="gal-item" data-index="16">
+          <img src="https://i.ibb.co/JF2L2mzz/728726948-1556445329279241-1140363067802763047-n.png" alt="Kreatywna florystyka Słupsk" fetchpriority="high">
+        </div>
+      </div>
+    </section>
+
+    <!-- Modal Lightbox dla Galerii -->
+    <div id="lightbox" class="lightbox">
+      <div class="lightbox-content">
+        <button class="lightbox-close" aria-label="Zamknij podgląd">&times;</button>
+        <button class="lightbox-nav prev" aria-label="Poprzednie zdjęcie">&#10094;</button>
+        <img class="lightbox-img" src="" alt="Podgląd zdjęcia">
+        <button class="lightbox-nav next" aria-label="Następne zdjęcie">&#10095;</button>
+      </div>
+    </div>
+
+    <!-- Sekcja Godziny Otwarcia -->
+    <section id="godziny">
+      <div class="hours-container">
+        <div class="hours-info reveal">
+          <span class="font-script" style="font-size:24px;color:rgba(255,255,255,0.65);display:block;margin-bottom:14px;">zapraszamy</span>
+          <h2>Godziny otwarcia</h2>
+          <div class="divider"></div>
+          <p>
+            Czekamy na Was od poniedziałku do soboty. W piątek otwieramy wyjątkowo o 7:00 rano — zapraszamy po najświeższe dostawy kwiatów!
+          </p>
+          <a href="tel:536341651" class="hours-btn">
+            <span>📞</span> 536 341 651
+          </a>
+        </div>
+
+        <div class="hours-table reveal" style="transition-delay: 0.2s;">
+          <!-- Poniedziałek -->
+          <div class="hours-row">
+            <span class="day">Poniedziałek</span>
+            <span class="time">08:00 – 19:00</span>
+          </div>
+          <!-- Wtorek -->
+          <div class="hours-row">
+            <span class="day">Wtorek</span>
+            <span class="time">08:00 – 19:00</span>
+          </div>
+          <!-- Środa -->
+          <div class="hours-row">
+            <span class="day">Środa</span>
+            <span class="time">08:00 – 19:00</span>
+          </div>
+          <!-- Czwartek -->
+          <div class="hours-row">
+            <span class="day">Czwartek</span>
+            <span class="time">08:00 – 19:00</span>
+          </div>
+          <!-- Piątek - WYRÓŻNIONY -->
+          <div class="hours-row featured">
+            <div>
+              <span class="day-title">Piątek</span>
+              <span class="day-sub">wcześniej!</span>
+            </div>
+            <span class="time">07:00 – 19:00</span>
+          </div>
+          <!-- Sobota -->
+          <div class="hours-row">
+            <span class="day">Sobota</span>
+            <span class="time">08:00 – 16:00</span>
+          </div>
+          <!-- Niedziela -->
+          <div class="hours-row closed" style="border-bottom: none;">
+            <span class="day">Niedziela</span>
+            <span class="time">Zamknięte</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sekcja Opinie -->
+    <section id="opinie">
+      <div class="opinions-header reveal">
+        <span class="font-script" style="font-size:26px;color:var(--purple);display:block;margin-bottom:10px;">co mówią klienci</span>
+        <h2>Opinie naszych klientów</h2>
+        <div class="ornament">
+          <div class="ornament-line"></div>
+          <span class="ornament-icon">✿</span>
+          <div class="ornament-line"></div>
+        </div>
+        <a href="https://www.facebook.com/klawendowa/reviews/?id=100044949981494&sk=reviews" target="_blank" rel="noopener noreferrer">
+          Zobacz wszystkie opinie na Facebook →
+        </a>
+      </div>
+
+      <div class="opinions-grid">
+        <!-- Opinia 1 -->
+        <div class="opinion-card reveal">
+          <div>
+            <div class="card-decor"></div>
+            <span class="stars">★★★★★</span>
+            <div class="quote-icon">❝</div>
+            <p class="quote-text">
+              Najlepsza Kwiaciarnia! Bukiety są przepiękne za każdym razem. Panie są genialne w tym co robią, cudowne i pomocne. Polecam z całego serca 🥰
+            </p>
+          </div>
+          <div class="author-section">
+            <div class="avatar">🌸</div>
+            <div>
+              <span class="author-name">Klient Kwiaciarni</span>
+              <span class="author-sub">Opinia z Facebook</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Opinia 2 -->
+        <div class="opinion-card reveal">
+          <div>
+            <div class="card-decor"></div>
+            <span class="stars">★★★★★</span>
+            <div class="quote-icon">❝</div>
+            <p class="quote-text">
+              Zamówiłam bukiet dla babci na urodziny i przy okazji dzień babci. Bukiet wykonany przepięknie, kompozycja trafiona w sedno! Babcia przeszczęśliwa ❤️ kobietki jesteście niezastąpione i mega utalentowane! Zamawiam zawsze u Was na różne okazje i wszystkim polecam serdecznie 😍
+            </p>
+          </div>
+          <div class="author-section">
+            <div class="avatar">🌸</div>
+            <div>
+              <span class="author-name">Klient Kwiaciarni</span>
+              <span class="author-sub">Opinia z Facebook</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Opinia 3 -->
+        <div class="opinion-card reveal">
+          <div>
+            <div class="card-decor"></div>
+            <span class="stars">★★★★★</span>
+            <div class="quote-icon">❝</div>
+            <p class="quote-text">
+              Chciałbym serdecznie polecić Kwiaciarnię Lawendową. Za każdym razem moje doświadczenia były doskonałe — bukiety zawsze pięknie skomponowane, dostarczone punktualnie. Dziękuję za niezawodność i kreatywność, gorąco polecam!
+            </p>
+          </div>
+          <div class="author-section">
+            <div class="avatar">🌸</div>
+            <div>
+              <span class="author-name">Klient Kwiaciarni</span>
+              <span class="author-sub">Opinia z Facebook</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sekcja Kontakt -->
+    <section id="kontakt">
+      <div style="text-align:center;max-width:600px;margin:0 auto 20px;" class="reveal">
+        <span class="font-script" style="font-size:26px;color:var(--purple);display:block;margin-bottom:10px;">skontaktuj się z nami</span>
+        <h2 style="font-size: 48px;font-weight: 700;color: var(--text);">Odwiedź nas lub zadzwoń</h2>
+        <div style="display:flex;align-items:center;gap:16px;justify-content:center;margin:20px 0;">
+          <div style="width:40px;height:1px;background:var(--border);"></div>
+          <span style="color:var(--purple);font-size:16px;">✿</span>
+          <div style="width:40px;height:1px;background:var(--border);"></div>
+        </div>
+      </div>
+
+      <div class="contact-container">
+        <!-- Dane Kontaktowe -->
+        <div class="contact-info-list reveal">
+          <!-- Telefon -->
+          <div class="contact-info-item">
+            <div class="contact-icon-wrapper">📞</div>
+            <div>
+              <span class="contact-item-label">Telefon</span>
+              <span class="contact-item-val">
+                <a href="tel:536341651">536 341 651</a>
+              </span>
+            </div>
+          </div>
+          <!-- Adres -->
+          <div class="contact-info-item">
+            <div class="contact-icon-wrapper">📍</div>
+            <div>
+              <span class="contact-item-label">Adres</span>
+              <span class="contact-item-val">Królowej Jadwigi 1/231, Słupsk 76-200</span>
+            </div>
+          </div>
+          <!-- Nr Konta -->
+          <div class="contact-info-item">
+            <div class="contact-icon-wrapper">🏦</div>
+            <div>
+              <span class="contact-item-label">Nr konta bankowego</span>
+              <span class="contact-item-val" style="font-family:'Nunito',monospace; font-size:14px; letter-spacing:0.5px;">
+                43 1020 4649 0000 7902 0180 5464
+              </span>
+            </div>
+          </div>
+          <!-- Facebook -->
+          <div class="contact-info-item" style="border-bottom: none;">
+            <div class="contact-icon-wrapper">📘</div>
+            <div>
+              <span class="contact-item-label">Facebook</span>
+              <span class="contact-item-val">
+                <a href="https://www.facebook.com/klawendowa/" target="_blank" rel="noopener noreferrer" style="color:var(--purple); font-family:'Nunito',sans-serif; font-size:15px; font-weight: 600;">
+                  Kwiaciarnia Lawendowa →
+                </a>
+              </span>
+            </div>
+          </div>
+
+          <a href="tel:536341651" class="contact-btn">Zadzwoń teraz</a>
+        </div>
+
+        <!-- Mapa -->
+        <div class="map-wrapper reveal" style="transition-delay: 0.2s;">
+          <span class="font-script" style="font-size:20px;color:var(--purple);display:block;margin-bottom:14px;">znajdź nas</span>
+          <div class="map-iframe-container">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2318.42898604615!2d17.008474212775322!3d54.473012589716014!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x46fe110545a5c455%3A0x6a32c43be3f108b!2sKwiaciarnia%20Lawendowa!5e0!3m2!1spl!2spl!4v1783328103009!5m2!1spl!2spl" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+          </div>
+          <div class="map-footer">
+            <span class="icon">📍</span>
+            <span class="address-text">Królowej Jadwigi 1/231, Słupsk 76-200</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Stopka -->
+    <footer>
+      <div class="footer-top">
+        <!-- Logo i Opis -->
+        <div class="footer-logo-section">
+          <a href="#" class="logo-wrapper">
+            <img class="logo-img" src="https://i.ibb.co/My68CnLp/616173045-1529108265264158-911031631424482847-n.jpg" alt="Kwiaciarnia Lawendowa">
+            <div>
+              <span class="logo-title">Kwiaciarnia Lawendowa</span>
+              <span class="logo-fullname">Kwiaciarnia Lawendowa s.c.<br>M.Kamińska M.Mierzejewska</span>
+            </div>
+          </a>
+          <p class="logo-desc">
+            Piękne bukiety i wyjątkowe kompozycje kwiatowe dla mieszkańców Słupska i okolic. Pasja, profesjonalizm i dbałość o każdy płatek.
+          </p>
+        </div>
+
+        <!-- Godziny -->
+        <div class="footer-col">
+          <span class="col-title">Godziny</span>
+          <ul>
+            <li>Poniedziałek – Czwartek: 08:00 – 19:00</li>
+            <li>Piątek: 07:00 – 19:00 (wcześniej!)</li>
+            <li>Sobota: 08:00 – 16:00</li>
+            <li>Niedziela: Zamknięte</li>
+          </ul>
+        </div>
+
+        <!-- Kontakt -->
+        <div class="footer-col">
+          <span class="col-title">Kontakt</span>
+          <a href="tel:536341651" class="phone-link">536 341 651</a>
+          <div style="font-family:'Nunito',sans-serif; font-size:14px; color:rgba(255,255,255,0.55); line-height:1.6;">
+            Królowej Jadwigi 1/231<br>
+            76-200 Słupsk
+          </div>
+          <a href="https://www.facebook.com/klawendowa/" target="_blank" rel="noopener noreferrer" class="fb-link">
+            📘 Kwiaciarnia Lawendowa
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span class="copyright">© 2026 Kwiaciarnia Lawendowa s.c. Wszelkie prawa zastrzeżone.</span>
+        <span class="motto">z miłością do kwiatów</span>
+        <span class="motto-icon">🌸</span>
+      </div>
+    </footer>
+
+    <!-- Skrypt JavaScript -->
+    <script>
+      // Nav scroll + nav-light toggle
+      const nav = document.querySelector('nav');
+      function handleScroll() {
+        const scrolled = window.scrollY > 80;
+        nav.classList.toggle('scrolled', scrolled);
+        nav.classList.toggle('nav-light', !scrolled);
+      }
+      window.addEventListener('scroll', handleScroll);
+      // Initialize state on load
+      handleScroll();
+
+      // IntersectionObserver for reveal animation on scroll
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach(e => {
+          if (e.isIntersecting) {
+            e.target.classList.add('visible');
+          }
+        });
+      }, { threshold: 0.08 });
+      document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+      // Smooth scroll for anchors
+      document.querySelectorAll('a[href^="#"]').forEach(a => {
+        a.addEventListener('click', e => {
+          const targetId = a.getAttribute('href');
+          if (targetId === '#') return;
+          e.preventDefault();
+          const targetEl = document.querySelector(targetId);
+          if (targetEl) {
+            // Close mobile menu if open
+            document.querySelector('.mobile-menu').classList.remove('open');
+            targetEl.scrollIntoView({ behavior: 'smooth' });
+          }
+        });
+      });
+
+      // Hamburger mobile menu
+      const hamburger = document.querySelector('.hamburger');
+      const mobileMenu = document.querySelector('.mobile-menu');
+      if (hamburger && mobileMenu) {
+        hamburger.addEventListener('click', () => {
+          mobileMenu.classList.toggle('open');
+          
+          // Toggle hamburger lines animation
+          const spans = hamburger.querySelectorAll('span');
+          if (mobileMenu.classList.contains('open')) {
+            spans[0].style.transform = 'rotate(45deg) translate(5px, 5px)';
+            spans[1].style.opacity = '0';
+            spans[2].style.transform = 'rotate(-45deg) translate(4px, -4px)';
+            spans.forEach(span => span.style.backgroundColor = 'var(--purple)');
+          } else {
+            spans[0].style.transform = 'none';
+            spans[1].style.opacity = '1';
+            spans[2].style.transform = 'none';
+            if (!nav.classList.contains('scrolled')) {
+              spans.forEach(span => span.style.backgroundColor = 'var(--white)');
+            } else {
+              spans.forEach(span => span.style.backgroundColor = 'var(--purple)');
+            }
+          }
+        });
+
+        // Close mobile menu when window is resized above mobile width
+        window.addEventListener('resize', () => {
+          if (window.innerWidth > 768 && mobileMenu.classList.contains('open')) {
+            mobileMenu.classList.remove('open');
+            const spans = hamburger.querySelectorAll('span');
+            spans[0].style.transform = 'none';
+            spans[1].style.opacity = '1';
+            spans[2].style.transform = 'none';
+            if (!nav.classList.contains('scrolled')) {
+              spans.forEach(span => span.style.backgroundColor = 'var(--white)');
+            } else {
+              spans.forEach(span => span.style.backgroundColor = 'var(--purple)');
+            }
+          }
+        });
+      }
+
+      // Lightbox functionality for Gallery
+      const lightbox = document.getElementById('lightbox');
+      const lightboxImg = lightbox.querySelector('.lightbox-img');
+      const lightboxClose = lightbox.querySelector('.lightbox-close');
+      const lightboxPrev = lightbox.querySelector('.lightbox-prev');
+      const lightboxNext = lightbox.querySelector('.lightbox-next');
+      const galleryItems = document.querySelectorAll('.gallery-masonry .gal-item');
+      
+      let currentImgIndex = 0;
+      const imagesSrcList = Array.from(galleryItems).map(item => item.querySelector('img').src);
+
+      function openLightbox(index) {
+        currentImgIndex = index;
+        lightboxImg.src = imagesSrcList[currentImgIndex];
+        lightbox.classList.add('open');
+        document.body.style.overflow = 'hidden'; // stop scroll background
+      }
+
+      function closeLightbox() {
+        lightbox.classList.remove('open');
+        document.body.style.overflow = ''; // restore scroll
+      }
+
+      function showPrevImage() {
+        currentImgIndex = (currentImgIndex - 1 + imagesSrcList.length) % imagesSrcList.length;
+        lightboxImg.src = imagesSrcList[currentImgIndex];
+      }
+
+      function showNextImage() {
+        currentImgIndex = (currentImgIndex + 1) % imagesSrcList.length;
+        lightboxImg.src = imagesSrcList[currentImgIndex];
+      }
+
+      galleryItems.forEach((item, index) => {
+        item.addEventListener('click', () => openLightbox(index));
+      });
+
+      if (lightboxClose) {
+        lightboxClose.addEventListener('click', closeLightbox);
+      }
+
+      // Close lightbox on clicking dark background
+      lightbox.addEventListener('click', (e) => {
+        if (e.target === lightbox) {
+          closeLightbox();
+        }
+      });
+
+      // Navigation in lightbox
+      const prevBtn = lightbox.querySelector('.lightbox-nav.prev');
+      const nextBtn = lightbox.querySelector('.lightbox-nav.next');
+      
+      if (prevBtn) prevBtn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        showPrevImage();
+      });
+      if (nextBtn) nextBtn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        showNextImage();
+      });
+
+      // Keyboard navigation
+      document.addEventListener('keydown', (e) => {
+        if (!lightbox.classList.contains('open')) return;
+        if (e.key === 'Escape') closeLightbox();
+        if (e.key === 'ArrowLeft') showPrevImage();
+        if (e.key === 'ArrowRight') showNextImage();
+      });
+    </script>
+  </body>
+</html>

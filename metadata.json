@@ -1,0 +1,6 @@
+{
+  "name": "Kwiaciarnia Lawendowa",
+  "description": "Elegancka, delikatna, kwiatowa strona internetowa Kwiaciarni Lawendowej w Słupsku.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
